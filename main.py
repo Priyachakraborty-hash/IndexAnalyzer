@@ -12,7 +12,7 @@ from src.reporter import Reporter
 
 def _configure_logging(verbose: bool) -> None:
     """
-    Configure logging level.
+    Configure logging level
     
     """
     level = logging.DEBUG if verbose else logging.WARNING
